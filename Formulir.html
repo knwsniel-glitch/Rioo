@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Kerja</title>
+    <style>
+
+        body{
+            font-family: Arial,sans serif;
+            background: linear-gradient(to right,#667eea,#764ba2,#764ba2);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container{
+            background: white;
+            padding: 30px;
+            width: 400px;
+            border-radius: 15px;
+            box shadow: 0 8px 20px rgba(0,0,0,0,2);
+        }
+        h2{
+            text-align: center;
+        }
+
+        input,textarea{
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        button{
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .submit{
+            background: #667eea;
+            color: white;
+        }
+
+        .reset{
+            background: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+    <body>
+
+        <div class="container">
+            <h2> Form Pendaftaran</h2>
+
+            <form>
+                <label>Nama :</label>
+                <input type="text" placeholder="Masukkan nama">
+                <br><br>
+
+                <label>Alamat :</label>
+                <textarea placeholder="Masukkan alamat"></textarea>
+                <br><br>
+
+                <label>Tempat Lahir :</label>
+                <input type="text">
+                <br><br>
+
+                <label>Tanggal lahir</label>
+                <input type="date">
+                <br><br>
+
+                <label>Jenis Kelamin :</label><br>
+                <input type="radio" name="jk"> Laki-Laki
+                <input type="radio" name="jk"> Perempuan
+                <br><br>
+
+                <label>Alamat web :</label>
+                <input type="url">
+                <br><br>
+
+                <label>Email :</label>
+                <input type="email">
+                <br><br>
+
+                <label>No HP</label>
+                <input type="tel">
+                <br><br>
+
+                <button class="submit">Submit</button>
+                <button class="reset">Reset</button>
+                
+            </form>
+        </div>
+    </body>
+    
+</body>
+</html>
